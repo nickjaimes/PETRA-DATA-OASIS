@@ -414,3 +414,11 @@ If you encounter any issues, please create a GitHub issue with:
 ---
 
 Built with 🏜️ from the deserts of digital scarcity to the oases of data abundance.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `ULTRA DEEP DIVE IMPLEMENTATION`
+2. `A Hydro-Logical Data Management Platform for Digital Scarcity`
+3. `Deep Dive Chronicle — From Desert Scarcity to Digital Abundance`
